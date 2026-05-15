@@ -1,0 +1,28 @@
+.hero{  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+    text-align: center;
+    background: url("assets/voyage.jpg");
+    background-size: cover;
+    color: thistle;
+}
+
+
+h3{
+    text-align: center;
+}
+
+.destinations{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+
+
+img{
+    width: 100%;
+    height: 250px;
+
+}
